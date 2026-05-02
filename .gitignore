@@ -54,3 +54,6 @@ Release/
 .DS_Store
 Thumbs.db
 Desktop.ini
+
+# --- Пользовательские файлы ---
+Tasks/**/Questions/
